@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://a-z-exe.github.io/UnhideTool/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://a-z-exe.github.io/UnhideTool/"/>
+    <xhtml:link rel="alternate" hreflang="fa-IR" href="https://a-z-exe.github.io/UnhideTool/fa/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://a-z-exe.github.io/UnhideTool/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://a-z-exe.github.io/UnhideTool/"/>
+  </url>
+  <url>
+    <loc>https://a-z-exe.github.io/UnhideTool/fa/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://a-z-exe.github.io/UnhideTool/"/>
+    <xhtml:link rel="alternate" hreflang="fa-IR" href="https://a-z-exe.github.io/UnhideTool/fa/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://a-z-exe.github.io/UnhideTool/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://a-z-exe.github.io/UnhideTool/"/>
+  </url>
+  <url>
+    <loc>https://a-z-exe.github.io/UnhideTool/de/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://a-z-exe.github.io/UnhideTool/"/>
+    <xhtml:link rel="alternate" hreflang="fa-IR" href="https://a-z-exe.github.io/UnhideTool/fa/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://a-z-exe.github.io/UnhideTool/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://a-z-exe.github.io/UnhideTool/"/>
+  </url>
+</urlset>

@@ -1,0 +1,15 @@
+{
+  "name": "Unhide Tool",
+  "short_name": "Unhide Tool",
+  "description": "Reveal hidden files and folders on Windows without deleting, moving or overwriting anything.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#18123e",
+  "theme_color": "#18123e",
+  "lang": "en",
+  "icons": [
+    { "src": "assets/icon-256.png", "sizes": "256x256", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

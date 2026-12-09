@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unhide Tool — Show Hidden Files &amp; Folders on Windows (Free, Portable)</title>
+<meta name="description" content="Free portable Windows tool that unhides files and folders on USB drives and disks. Removes only the Hidden and System attributes — nothing is deleted, moved or overwritten. Persian, English and German UI.">
+<meta name="author" content="AmirHossein Zarei (A-z-exe)">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#18123e">
+<link rel="canonical" href="https://a-z-exe.github.io/UnhideTool/">
+<link rel="alternate" hreflang="en" href="https://a-z-exe.github.io/UnhideTool/">
+<link rel="alternate" hreflang="fa-IR" href="https://a-z-exe.github.io/UnhideTool/fa/">
+<link rel="alternate" hreflang="de" href="https://a-z-exe.github.io/UnhideTool/de/">
+<link rel="alternate" hreflang="x-default" href="https://a-z-exe.github.io/UnhideTool/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Unhide Tool">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="fa_IR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:title" content="Unhide Tool — Show Hidden Files &amp; Folders on Windows">
+<meta property="og:description" content="Portable 900 KB utility for USB drives and disks. Clears only the Hidden and System attributes — never deletes, moves or overwrites anything.">
+<meta property="og:url" content="https://a-z-exe.github.io/UnhideTool/">
+<meta property="og:image" content="https://a-z-exe.github.io/UnhideTool/assets/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Unhide Tool — reveal hidden files and folders on Windows">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Unhide Tool — Show Hidden Files &amp; Folders on Windows">
+<meta name="twitter:description" content="Free, portable Windows utility that removes only the Hidden and System attributes. Nothing is deleted or overwritten.">
+<meta name="twitter:image" content="https://a-z-exe.github.io/UnhideTool/assets/social-preview.png">
+
+<link rel="icon" href="assets/icon-256.png" type="image/png" sizes="256x256">
+<link rel="apple-touch-icon" href="assets/icon-256.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="assets/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://a-z-exe.github.io/UnhideTool/#app",
+      "name": "Unhide Tool",
+      "alternateName": "UnhideTool",
+      "description": "Portable Windows utility that reveals hidden files and folders on USB drives and disks by removing only the Hidden and System attributes. Nothing is deleted, moved or overwritten. Available in Persian, English and German.",
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "File Management",
+      "operatingSystem": "Windows 7, Windows 8, Windows 8.1, Windows 10, Windows 11",
+      "softwareVersion": "2.0.0",
+      "fileSize": "900KB",
+      "downloadUrl": "https://github.com/A-z-exe/UnhideTool/releases/latest/download/UnhideTool.exe",
+      "installUrl": "https://a-z-exe.github.io/UnhideTool/",
+      "softwareHelp": "https://github.com/A-z-exe/UnhideTool#readme",
+      "license": "https://github.com/A-z-exe/UnhideTool/blob/main/LICENSE",
+      "isAccessibleForFree": true,
+      "inLanguage": ["en", "fa", "de"],
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-09",
+      "screenshot": "https://a-z-exe.github.io/UnhideTool/assets/screenshot-en-dark.png",
+      "author": { "@id": "https://a-z-exe.github.io/UnhideTool/#author" },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://a-z-exe.github.io/UnhideTool/#author",
+      "name": "AmirHossein Zarei",
+      "alternateName": "A-z-exe",
+      "jobTitle": "Android developer and security tooling author",
+      "url": "https://a-z-exe.github.io/",
+      "sameAs": [
+        "https://github.com/A-z-exe",
+        "https://www.linkedin.com/in/amirhossein-zarei-7a401385",
+        "https://t.me/A_z_exe"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://a-z-exe.github.io/UnhideTool/#website",
+      "url": "https://a-z-exe.github.io/UnhideTool/",
+      "name": "Unhide Tool",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://a-z-exe.github.io/UnhideTool/#author" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://a-z-exe.github.io/UnhideTool/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Unhide Tool delete or move my files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The program only calls File.SetAttributes to clear the Hidden and System bits of the items you confirm. It never deletes, moves, renames, opens for writing or overwrites a file or folder."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work on exFAT, FAT32 and NTFS drives?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. exFAT, FAT32 and NTFS all support the Hidden and System attributes. The tool was originally written for a 1.8 TB exFAT USB drive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need administrator rights?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually not. You only need elevation when the scan reports an access error on an item owned by another account; in that case run the program as administrator."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why are some folders still hidden in Explorer after unhiding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Explorer has its own setting, “Don’t show hidden files, folders, or drives”. Press F5 in the open window, and if needed enable View → Show → Hidden items. Files created later with the hidden attribute stay hidden as expected."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is the attribute backup written?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Before changing anything the previous attributes are saved to %TEMP%\\UnhideTool\\backup-YYYYMMDD-HHMMSS.txt. Copy that file somewhere safe if you want to keep a record."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Unhide Tool free and open source?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It is released under the MIT license and the full C# source, build script and CI workflow are on GitHub at github.com/A-z-exe/UnhideTool."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does Windows SmartScreen warn about the executable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The executable is not code-signed, so Windows may show “Windows protected your PC”. Choose More info → Run anyway. The program makes no network connections and sends no data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which languages does the interface support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Persian with a full right-to-left layout, English and German. The language can be switched at runtime with Ctrl+1, Ctrl+2 and Ctrl+3."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="./">
+      <img src="assets/icon-256.png" width="30" height="30" alt="Unhide Tool icon">
+      <span>Unhide Tool <small>Windows utility</small></span>
+    </a>
+    <a class="nav-link" href="#features">Features</a>
+    <a class="nav-link" href="#screenshots">Screenshots</a>
+    <a class="nav-link" href="#guide">How to</a>
+    <a class="nav-link" href="#faq">FAQ</a>
+    <a class="nav-link" href="#download">Download</a>
+    <a class="nav-link" href="https://github.com/A-z-exe/UnhideTool">GitHub</a>
+    <nav class="lang" aria-label="Language">
+      <a href="./" aria-current="page" hreflang="en">EN</a>
+      <a href="fa/" hreflang="fa">فا</a>
+      <a href="de/" hreflang="de">DE</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div>
+      <span class="eyebrow">Free · portable · open source</span>
+      <h1>Unhide hidden files and folders on Windows</h1>
+      <p class="lead">A 900&nbsp;KB utility for USB sticks, external disks and internal drives. It clears only the <strong>Hidden</strong> and <strong>System</strong> attributes — never deletes, moves or overwrites anything.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/A-z-exe/UnhideTool/releases/latest/download/UnhideTool.exe">Download for Windows</a>
+        <a class="btn btn-ghost" href="https://github.com/A-z-exe/UnhideTool">View source on GitHub</a>
+      </div>
+      <ul class="chips">
+        <li>Windows 7–11</li>
+        <li>No installer</li>
+        <li>No admin needed</li>
+        <li>فارسی · English · Deutsch</li>
+        <li>MIT license</li>
+      </ul>
+    </div>
+    <div class="hero-art">
+      <img src="assets/icon.png" width="512" height="512" alt="Unhide Tool application icon: a violet rounded square with a white eye">
+    </div>
+  </div>
+</section>
+
+<main id="main">
+
+  <section class="section" id="problem">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">The problem</p>
+        <h2>Your files are probably not gone — they are hidden</h2>
+        <p class="sub">After a USB drive is used on an infected Windows machine, folders often “disappear”. The data is usually still there; malware has simply set the Hidden and System attributes so Explorer stops drawing the entries.</p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <div class="feature-icon" aria-hidden="true">!</div>
+          <h3>Generic scripts make it worse</h3>
+          <p>Many “unhide” scripts from the internet delete <code>desktop.ini</code>, <code>System Volume Information</code>, autorun files or even format the drive.</p>
+        </div>
+        <div class="card">
+          <div class="feature-icon" aria-hidden="true">✓</div>
+          <h3>This tool does the opposite</h3>
+          <p>It removes <strong>only</strong> the Hidden and System bits, keeps everything else untouched, and writes an attribute backup before it starts.</p>
+        </div>
+        <div class="card">
+          <div class="feature-icon" aria-hidden="true">↺</div>
+          <h3>Tested on a real drive</h3>
+          <p>A 1.8&nbsp;TB exFAT USB drive with 8 missing top-level folders was restored completely; nothing was deleted or moved.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="how">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Three enforced steps</p>
+        <h2>Select a drive → scan → unhide</h2>
+        <p class="sub">The next action stays disabled until the previous one is complete, so a wrong click cannot run the operation on the wrong disk.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div>
+            <h3>Select the drive</h3>
+            <p>Pick a USB stick, external disk or internal drive. Each entry shows its label, file system and size.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>Scan for hidden entries</h3>
+            <p>A cancellable recursive scan counts and lists every item carrying Hidden or System. Preview-only mode guarantees that nothing is modified.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>Unhide and confirm</h3>
+            <p>Review the list, confirm once, and the attributes are cleared. The status bar reports success and failures; the backup path is written to the log.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="screenshots">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Screenshots</p>
+        <h2>Light and dark, left-to-right and right-to-left</h2>
+        <p class="sub">The same window in Persian with a fully mirrored layout and in English with the dark theme.</p>
+      </div>
+      <div class="shots">
+        <figure class="shot">
+          <img src="assets/screenshot-fa-light.png" width="1076" height="799" loading="lazy" alt="Unhide Tool main window in Persian with a right-to-left layout and the light theme, listing hidden folders on drive X">
+          <figcaption>Persian UI — right-to-left layout, light theme.</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/screenshot-en-dark.png" width="1076" height="799" loading="lazy" alt="Unhide Tool main window in English with the dark theme, showing the scan results list and the Unhide button">
+          <figcaption>English UI — dark theme, scan results and the three-step flow.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="features">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Features</p>
+        <h2>Small tool, careful behaviour</h2>
+        <p class="sub">Everything is built around one rule: reveal the files without risking the data.</p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <div class="feature-icon" aria-hidden="true">🛡</div>
+          <h3>Safe by design</h3>
+          <p>Only the Hidden and System bits are cleared. No delete, move, overwrite or format operation exists in the code.</p>
+        </div>
+        <div class="card">
+          <div class="feature-icon" aria-hidden="true">🗂</div>
+          <h3>Attribute backup</h3>
+          <p>The previous attributes of every item are written to <code>%TEMP%\UnhideTool\</code> before the first change.</p>
+        </div>
+        <div class="card">
+          <div class="feature-icon" aria-hidden="true">🔍</div>
+          <h3>Whole-drive scan</h3>
+          <p>Recursive and cancellable. Junctions, symbolic links and other reparse points are not followed.</p>
+        </div>
+        <div class="card">
+          <div class="feature-icon" aria-hidden="true">👁</div>
+          <h3>Preview-only mode</h3>
+          <p>Scan and inspect the results without writing a single attribute — useful for a first look at an unknown drive.</p>
+        </div>
+        <div class="card">
+          <div class="feature-icon" aria-hidden="true">🌐</div>
+          <h3>Three languages</h3>
+          <p>Persian with a complete RTL layout, English and German, switchable at runtime with Ctrl+1/2/3.</p>
+        </div>
+        <div class="card">
+          <div class="feature-icon" aria-hidden="true">🎨</div>
+          <h3>Light &amp; dark themes</h3>
+          <p>Follows the Windows app theme on first launch and can be switched at any time with Ctrl+L / Ctrl+D.</p>
+        </div>
+        <div class="card">
+          <div class="feature-icon" aria-hidden="true">🧾</div>
+          <h3>Readable results</h3>
+          <p>Each hit is listed with attribute codes (H, S, D, A) and per-item errors appear in the log.</p>
+        </div>
+        <div class="card">
+          <div class="feature-icon" aria-hidden="true">📦</div>
+          <h3>Zero dependencies</h3>
+          <p>A single WinForms executable. No installer, no admin rights, no background service, no network access.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="safety">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Safety</p>
+        <h2>What it changes — and what it never does</h2>
+        <p class="sub">The behaviour is deliberately narrow, because recovering files matters more than convenience.</p>
+      </div>
+      <div class="safety">
+        <div class="panel good">
+          <h3>It changes</h3>
+          <ul>
+            <li>The <code>Hidden</code> and <code>System</code> bits of the items you confirmed, via <code>File.SetAttributes</code>.</li>
+            <li>Nothing else. No other attribute and no file content is touched.</li>
+            <li>The previous state is recorded first in the backup file.</li>
+          </ul>
+        </div>
+        <div class="panel bad">
+          <h3>It never</h3>
+          <ul>
+            <li>Deletes, moves or renames a file or folder.</li>
+            <li>Opens, rewrites or truncates file contents.</li>
+            <li>Touches <code>desktop.ini</code>, <code>.temp-*</code>, <code>System Volume Information</code>, <code>$RECYCLE.BIN</code> or <code>.Trashes</code> unless you explicitly enable system folders.</li>
+            <li>Sends any data anywhere — the program has no network code.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="note">
+        <strong>Backup format:</strong> <code>attributes&lt;TAB&gt;path</code>, one line per item, stored at
+        <code>%TEMP%\UnhideTool\backup-YYYYMMDD-HHMMSS.txt</code>.
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="compatibility">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Compatibility</p>
+        <h2>Works on the drives people actually use</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Item</th><th scope="col">Support</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Windows versions</td><td>Windows 7, 8, 8.1, 10, 11 — x86 and x64</td></tr>
+            <tr><td>File systems</td><td>exFAT, FAT32, NTFS (all support Hidden and System)</td></tr>
+            <tr><td>Runtime</td><td>.NET Framework 4.0 or newer — already present on Windows 10 and 11</td></tr>
+            <tr><td>Privileges</td><td>Normal user for readable files; administrator only when access is denied</td></tr>
+            <tr><td>Network</td><td>None. No telemetry, no update check, no remote calls</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Step-by-step</p>
+        <h2>How to unhide files on a USB drive</h2>
+        <p class="sub">A short walkthrough for the common “my folders vanished after using this stick” case.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div>
+            <h3>Connect the drive and open the tool</h3>
+            <p>Run <code>UnhideTool.exe</code>. No installation is required. If Windows SmartScreen appears, choose <em>More info → Run anyway</em>.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>Pick the correct letter</h3>
+            <p>Select the USB drive from the list — check the label and size so you do not operate on an internal disk by mistake.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>Scan, review, unhide</h3>
+            <p>Press <strong>Scan</strong>, check the results, then press <strong>Unhide</strong> and confirm. The backup path appears in the log.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h3>Refresh Explorer</h3>
+            <p>If the folders still do not appear in an already-open window, press <strong>F5</strong>. Also check <em>View → Show → Hidden items</em>, because Explorer has its own visibility setting.</p>
+          </div>
+        </div>
+      </div>
+      <div class="note">
+        <strong>Tip:</strong> On a drive you do not trust yet, enable <em>Preview only</em> first. The scan lists the hidden items without changing anything, so you can decide calmly.
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="compare">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Comparison</p>
+        <h2>Unhide Tool vs. the <code>attrib</code> command</h2>
+        <p class="sub">Both can clear the attributes. The difference is how much they can damage when something goes wrong.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Aspect</th><th scope="col">Unhide Tool</th><th scope="col">attrib -h -s /s /d</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Preview before writing</td><td>Yes, with a results list</td><td>No</td></tr>
+            <tr><td>Attribute backup</td><td>Automatic, before any change</td><td>No</td></tr>
+            <tr><td>Scope</td><td>Selected drive, skip list applied</td><td>Whatever the wildcard matches</td></tr>
+            <tr><td>Accidental system-folder changes</td><td>Blocked by default</td><td>Possible</td></tr>
+            <tr><td>Progress and error reporting</td><td>Yes, per item</td><td>Console output only</td></tr>
+            <tr><td>Interface</td><td>Persian / English / German GUI</td><td>Command line</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2>Frequently asked questions</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Does Unhide Tool delete or move my files?</summary>
+          <p>No. The program only calls <code>File.SetAttributes</code> to clear the Hidden and System bits of the items you confirm. It never deletes, moves, renames, opens for writing or overwrites a file or folder.</p>
+        </details>
+        <details>
+          <summary>Does it work on exFAT, FAT32 and NTFS drives?</summary>
+          <p>Yes. exFAT, FAT32 and NTFS all support the Hidden and System attributes. The tool was originally written for a 1.8&nbsp;TB exFAT USB drive.</p>
+        </details>
+        <details>
+          <summary>Do I need administrator rights?</summary>
+          <p>Usually not. You only need elevation when the scan reports an access error on an item owned by another account; in that case run the program as administrator.</p>
+        </details>
+        <details>
+          <summary>Why are some folders still hidden in Explorer after unhiding?</summary>
+          <p>Explorer has its own setting, “Don’t show hidden files, folders, or drives”. Press F5 in the open window, and if needed enable <em>View → Show → Hidden items</em>. Files created later with the hidden attribute stay hidden as expected.</p>
+        </details>
+        <details>
+          <summary>Where is the attribute backup written?</summary>
+          <p>Before changing anything the previous attributes are saved to <code>%TEMP%\UnhideTool\backup-YYYYMMDD-HHMMSS.txt</code>. Copy that file somewhere safe if you want to keep a record.</p>
+        </details>
+        <details>
+          <summary>Is Unhide Tool free and open source?</summary>
+          <p>Yes. It is released under the MIT license and the full C# source, build script and CI workflow are on GitHub at <a href="https://github.com/A-z-exe/UnhideTool">github.com/A-z-exe/UnhideTool</a>.</p>
+        </details>
+        <details>
+          <summary>Why does Windows SmartScreen warn about the executable?</summary>
+          <p>The executable is not code-signed, so Windows may show “Windows protected your PC”. Choose <em>More info → Run anyway</em>. The program makes no network connections and sends no data.</p>
+        </details>
+        <details>
+          <summary>Which languages does the interface support?</summary>
+          <p>Persian with a full right-to-left layout, English and German. The language can be switched at runtime with <kbd>Ctrl</kbd>+<kbd>1</kbd>, <kbd>Ctrl</kbd>+<kbd>2</kbd> and <kbd>Ctrl</kbd>+<kbd>3</kbd>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="download">
+    <div class="container">
+      <div class="download">
+        <div>
+          <p class="kicker" style="color:#c3c8f5">Download</p>
+          <h2>Get Unhide Tool 2.0.0</h2>
+          <p>A single portable executable. No installer, no admin rights and no network access.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://github.com/A-z-exe/UnhideTool/releases/latest/download/UnhideTool.exe">Download UnhideTool.exe</a>
+            <a class="btn btn-ghost" href="https://github.com/A-z-exe/UnhideTool/releases/latest">All releases</a>
+          </div>
+          <p class="meta-line">SHA-256 <code>c0d92ff3f46f62ccdd9167851b6f2f609ea422e053c9476f86a2413f7e32b1e9</code></p>
+          <p class="meta-line">Windows 7–11 · 900&nbsp;KB · MIT license · updated 2026-12-09</p>
+        </div>
+        <div class="art">
+          <img src="assets/icon.png" width="512" height="512" loading="lazy" alt="Unhide Tool icon">
+        </div>
+      </div>
+      <div class="note">
+        <strong>SmartScreen note:</strong> the file is not code-signed. If Windows shows “Windows protected your PC”, click <em>More info</em> and then <em>Run anyway</em>. You can verify the download with the SHA-256 above.
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="developer">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Developer</p>
+        <h2>Built and maintained by AmirHossein Zarei</h2>
+        <p class="sub">Security enthusiast, bug bounty hunter and Android developer. Unhide Tool is written in C# 5 with WinForms and built by the compiler that ships with the .NET Framework.</p>
+      </div>
+      <div class="dev">
+        <div>
+          <h3>AmirHossein Zarei <span class="muted small">(A-z-exe)</span></h3>
+          <p>Version 2.0.0 · C# 5.0 · .NET Framework 4.x · Windows 7–11</p>
+        </div>
+        <div class="dev-links">
+          <a href="https://github.com/A-z-exe">GitHub</a>
+          <a href="https://a-z-exe.github.io/">Website</a>
+          <a href="https://t.me/A_z_exe">Telegram</a>
+          <a href="https://www.linkedin.com/in/amirhossein-zarei-7a401385">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container row">
+    <p>© 2026 AmirHossein Zarei (A-z-exe). Released under the <a href="https://github.com/A-z-exe/UnhideTool/blob/main/LICENSE">MIT license</a>.</p>
+    <p><a href="https://github.com/A-z-exe/UnhideTool">Source</a> · <a href="https://github.com/A-z-exe/UnhideTool/releases">Releases</a> · <a href="fa/">فارسی</a> · <a href="de/">Deutsch</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

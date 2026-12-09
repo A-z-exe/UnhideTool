@@ -1,0 +1,55 @@
+name: Build
+
+on:
+  push:
+    branches: [ main, master ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build UnhideTool.exe
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build with the bundled .NET Framework compiler
+        shell: pwsh
+        run: .\build.ps1
+
+      - name: Show artifact
+        shell: pwsh
+        run: Get-Item .\dist\UnhideTool.exe | Select-Object FullName, Length
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: UnhideTool-windows
+          path: dist/UnhideTool.exe
+          if-no-files-found: error
+
+  release:
+    name: Attach binary to release
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: UnhideTool-windows
+          path: dist
+
+      - name: Publish release asset
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/UnhideTool.exe
+          generate_release_notes: true

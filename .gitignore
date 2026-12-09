@@ -1,0 +1,25 @@
+# Build output
+dist/
+bin/
+obj/
+*.exe
+*.pdb
+*.obj
+*.o
+
+# Visual Studio / Rider
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userprefs
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local screenshots/scratch
+scratch/
+*.log

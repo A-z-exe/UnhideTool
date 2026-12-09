@@ -19,6 +19,7 @@
   <img alt=".NET Framework 4.x" src="https://img.shields.io/badge/.NET%20Framework-4.x-512BD4">
   <img alt="Version 2.0.0" src="https://img.shields.io/badge/version-2.0.0-5B6CFF">
   <img alt="MIT License" src="https://img.shields.io/badge/license-MIT-green">
+  <a href="https://github.com/A-z-exe/UnhideTool/actions/workflows/build.yml"><img alt="Build" src="https://github.com/A-z-exe/UnhideTool/actions/workflows/build.yml/badge.svg"></a>
 </p>
 
 ---

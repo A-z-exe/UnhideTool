@@ -66,6 +66,8 @@ Generic "unhide" scripts found online tend to delete `desktop.ini`, `System Volu
 
 Grab the latest `UnhideTool.exe` from the [**Releases**](https://github.com/A-z-exe/UnhideTool/releases/latest) page — it is a single portable file.
 
+Project page: [**a-z-exe.github.io/UnhideTool**](https://a-z-exe.github.io/UnhideTool/) — screenshots, safety notes and the download in a browser.
+
 > **SmartScreen:** the executable is not code-signed, so Windows may show *“Windows protected your PC”*. Click **More info → Run anyway**. The app makes no network connections.
 
 ## Usage
@@ -162,6 +164,7 @@ UnhideTool/
 │  ├─ AssemblyInfo.cs  version metadata
 │  └─ app.manifest     DPI awareness + supported OS list
 ├─ assets/             icon, banner, screenshots
+├─ docs/               project landing page (GitHub Pages, EN/FA/DE)
 ├─ build.ps1           one-command build
 ├─ .github/workflows/build.yml
 └─ LICENSE

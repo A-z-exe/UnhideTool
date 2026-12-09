@@ -57,6 +57,8 @@
 
 آخرین `UnhideTool.exe` را از صفحه‌ی [**Releases**](https://github.com/A-z-exe/UnhideTool/releases/latest) بگیر — یک فایل قابل حمل.
 
+صفحه‌ی پروژه: [**a-z-exe.github.io/UnhideTool**](https://a-z-exe.github.io/UnhideTool/) — تصاویر، نکات امنیتی و دانلود در مرورگر.
+
 > **SmartScreen:** فایل امضای دیجیتال ندارد و ویندوز ممکن است پیام *«Windows protected your PC»* بدهد. روی **More info → Run anyway** بزن. برنامه هیچ ارتباط شبکه‌ای ندارد.
 
 ## روش استفاده
@@ -155,6 +157,7 @@ UnhideTool/
 │  ├─ AssemblyInfo.cs  اطلاعات نسخه
 │  └─ app.manifest     DPI و فهرست سیستم‌عامل‌های پشتیبانی‌شده
 ├─ assets/             آیکون، بنر، تصاویر
+├─ docs/               صفحه‌ی پروژه (GitHub Pages، سه‌زبانه)
 ├─ build.ps1           ساخت با یک فرمان
 ├─ .github/workflows/build.yml
 └─ LICENSE

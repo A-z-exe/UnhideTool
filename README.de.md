@@ -57,6 +57,8 @@ Viele „Unhide“-Skripte aus dem Netz löschen `desktop.ini` oder `System Volu
 
 Die neueste `UnhideTool.exe` gibt es auf der [**Releases**](https://github.com/A-z-exe/UnhideTool/releases/latest)-Seite — eine einzelne portable Datei.
 
+Projektseite: [**a-z-exe.github.io/UnhideTool**](https://a-z-exe.github.io/UnhideTool/) — Screenshots, Sicherheitshinweise und Downloads im Browser.
+
 > **SmartScreen:** Die EXE ist nicht signiert, daher kann Windows *„Windows hat den Start dieser App verhindert“* anzeigen. Auf **Weitere Informationen → Trotzdem ausführen** klicken. Das Programm baut keine Netzwerkverbindungen auf.
 
 ## Verwendung
@@ -153,6 +155,7 @@ UnhideTool/
 │  ├─ AssemblyInfo.cs  Versionsmetadaten
 │  └─ app.manifest     DPI + unterstützte Windows-Versionen
 ├─ assets/             Icon, Banner, Screenshots
+├─ docs/               Projektseite (GitHub Pages, EN/FA/DE)
 ├─ build.ps1           Build mit einem Befehl
 ├─ .github/workflows/build.yml
 └─ LICENSE

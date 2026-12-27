@@ -15,7 +15,7 @@ namespace UnhideTool
     {
         public const string AppName = "Unhide Tool";
         public const string AppNameFull = "Unhide Tool";
-        public const string AppVersion = "2.0.0";
+        public const string AppVersion = "2.1.0";
         public const string Developer = "AmirHossein Zarei (A-z-exe)";
         public const string GitHubUrl = "https://github.com/A-z-exe/UnhideTool";
         public const string ProfileUrl = "https://github.com/A-z-exe";

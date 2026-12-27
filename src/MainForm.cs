@@ -13,7 +13,7 @@ namespace UnhideTool
 
         // --- menu -----------------------------------------------------------
         private readonly MenuStrip _menu = new MenuStrip();
-        private ToolStripMenuItem _miApp, _miReload, _miExit, _miLang, _miTheme, _miLight, _miDark, _miAbout;
+        private ToolStripMenuItem _miApp, _miReload, _miExit, _miLang, _miTheme, _miLight, _miDark, _miAbout, _miRecovery;
         private ToolStripMenuItem[] _miLanguages;
 
         // --- header ---------------------------------------------------------
@@ -36,6 +36,7 @@ namespace UnhideTool
         private readonly Button _btnScan = new Button();
         private readonly Button _btnApply = new Button();
         private readonly Button _btnCancel = new Button();
+        private readonly Button _btnRecovery = new Button();
         private Panel _hintPanel;
         private readonly Label _hint = new Label();
 
@@ -175,6 +176,10 @@ namespace UnhideTool
             _miTheme.DropDownItems.Add(_miLight);
             _miTheme.DropDownItems.Add(_miDark);
 
+            _miRecovery = new ToolStripMenuItem();
+            _miRecovery.ShortcutKeys = Keys.Control | Keys.R;
+            _miRecovery.Click += delegate { OpenRecovery(); };
+
             _miAbout = new ToolStripMenuItem();
             _miAbout.ShortcutKeys = Keys.F1;
             _miAbout.Click += delegate { ShowAbout(); };
@@ -182,6 +187,7 @@ namespace UnhideTool
             _menu.Items.Add(_miApp);
             _menu.Items.Add(_miLang);
             _menu.Items.Add(_miTheme);
+            _menu.Items.Add(_miRecovery);
             _menu.Items.Add(_miAbout);
         }
 
@@ -320,9 +326,15 @@ namespace UnhideTool
             _btnCancel.Enabled = false;
             _btnCancel.Click += delegate { if (_bw.IsBusy) _bw.CancelAsync(); };
 
+            _btnRecovery.AutoSize = false;
+            _btnRecovery.Height = 32;
+            _btnRecovery.Margin = new Padding(24, 0, 0, 0);
+            _btnRecovery.Click += delegate { OpenRecovery(); };
+
             row.Controls.Add(_btnScan);
             row.Controls.Add(_btnApply);
             row.Controls.Add(_btnCancel);
+            row.Controls.Add(_btnRecovery);
             _actionsPanel.Controls.Add(row);
         }
 
@@ -428,6 +440,7 @@ namespace UnhideTool
                 _miLight.Text = L10n.S("menu.themeLight");
                 _miDark.Text = L10n.S("menu.themeDark");
                 _miAbout.Text = L10n.S("menu.about");
+                _miRecovery.Text = L10n.S("menu.recovery");
                 for (int i = 0; i < 3; i++) _miLanguages[i].Checked = ((int)L10n.Current == i);
                 _miLight.Checked = Settings.Theme == ThemeMode.Light;
                 _miDark.Checked = Settings.Theme == ThemeMode.Dark;
@@ -445,6 +458,7 @@ namespace UnhideTool
                 _btnScan.Text = L10n.S("btn.scan");
                 _btnApply.Text = L10n.S("btn.apply");
                 _btnCancel.Text = L10n.S("btn.cancel");
+                _btnRecovery.Text = L10n.S("menu.recovery") + "…";
                 _logTitle.Text = L10n.S("log.title");
 
                 _lv.Columns[0].Text = L10n.S("col.path");
@@ -453,6 +467,7 @@ namespace UnhideTool
                 SizeButton(_btnScan, 120);
                 SizeButton(_btnApply, 230);
                 SizeButton(_btnCancel, 90);
+                SizeButton(_btnRecovery, 130);
 
                 if (initial)
                 {
@@ -848,6 +863,20 @@ namespace UnhideTool
         private void ShowAbout()
         {
             using (AboutForm f = new AboutForm())
+            {
+                f.ShowDialog(this);
+            }
+        }
+
+        private void OpenRecovery()
+        {
+            if (_bw.IsBusy)
+            {
+                MessageBox.Show(this, L10n.S("rec.msg.busy"), L10n.S("rec.title"),
+                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
+            using (RecoveryForm f = new RecoveryForm())
             {
                 f.ShowDialog(this);
             }

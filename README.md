@@ -92,6 +92,7 @@ If the unhidden folders still do not show up in an already-open Explorer window,
 |---|---|
 | `Ctrl+1` / `Ctrl+2` / `Ctrl+3` | فارسی / English / Deutsch |
 | `Ctrl+L` / `Ctrl+D` | light / dark theme |
+| `Ctrl+R` | open the Recovery section |
 | `F5` | refresh the drive list |
 | `F1` | About dialog |
 | `Ctrl+Q` | quit |
@@ -105,6 +106,21 @@ UnhideTool.exe [drive] [--lang=fa|en|de] [--theme=light|dark] [--about]
 ```bat
 UnhideTool.exe J: --lang=fa --theme=dark
 ```
+
+## Recovery
+
+The **Recovery** section (menu **Recovery**, button in the toolbar, or `Ctrl+R`) carves deleted or lost photos and videos out of a memory card or a disk-image file — **read-only**: nothing is ever written to the source.
+
+- **Two sources** — read a removable/fixed drive directly (`\\.\X:`, needs *Run as administrator*) or a disk-image file such as `card.img` (no admin required).
+- **No file system needed** — scans the raw bytes for file signatures, so it works on formatted, corrupted or RAW cards.
+- **Photos** — JPEG, PNG, GIF, BMP, WebP, HEIC. Every still image is decoded and checked before it is kept; nested EXIF thumbnails and previews inside a larger file are not extracted as separate files.
+- **Videos** — MP4, MOV, 3GP, AVI (container-aware, so the real end of each file is found).
+- **Parallel scan** — the source is split into chunks scanned by several threads; every chunk is read-only and the scan can be cancelled at any time.
+- **Duplicates & dates** — identical files are detected with SHA-256 and skipped; MP4/MOV and EXIF dates are read and files are sorted into `YYYY-MM-DD` folders (`_no_date` when no date is available).
+- **Report** — `recovery-report.txt` (summary) and `recovery-files.csv` (offset, size, date, SHA-256, status of every candidate) are written next to the recovered files.
+- **Output safety** — the output folder may not be on the same drive as a raw source; the output is never allowed to overlap the card being recovered.
+
+> Raw-volume reading requires administrator rights. If access is denied, run Unhide Tool as administrator or recover from an image file instead.
 
 ## What it changes — and what it does not
 

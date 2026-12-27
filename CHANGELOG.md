@@ -3,6 +3,17 @@
 All notable changes to **Unhide Tool** are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- **Recovery** section (menu, toolbar button, `Ctrl+R`): read-only carving of lost photos and videos from a memory card (raw volume, administrator) or a disk-image file.
+- Signature carvers with format-aware end detection for JPEG, PNG, GIF, BMP, WebP, HEIC, MP4, MOV, 3GP and AVI; still images are fully decoded before they are kept.
+- Parallel, cancellable chunked scan; nested files (EXIF thumbnails, previews) inside a larger recovered file are ignored.
+- SHA-256 de-duplication, EXIF / `mvhd` date extraction and organisation into `YYYY-MM-DD` / `_no_date` folders.
+- `recovery-report.txt` and `recovery-files.csv` written next to the recovered files; the output folder is blocked from being on the same drive as a raw source.
+- Recovery dialog fully localized in فارسی / English / Deutsch with light & dark themes; new README sections in all three languages.
+
 ## [2.0.0] — 2026-12-07
 
 The graphical rewrite of the original console utility.

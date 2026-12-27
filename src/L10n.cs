@@ -357,6 +357,247 @@ namespace UnhideTool
                 "Erstellt mit C# und WinForms — ohne externe Abhängigkeiten"
             };
 
+            // ---------------- recovery ----------------
+            t["rec.title"] = new[] { "ریکاوری", "Recovery", "Wiederherstellung" };
+            t["rec.subtitle"] = new[]
+            {
+                "بازیابی عکس و ویدیو از کارت حافظه یا فایل ایمیج — فقط خواندنی، بدون هیچ نوشتنی روی منبع",
+                "Recover photos and videos from a memory card or image file — read-only, nothing is written to the source",
+                "Fotos und Videos von Speicherkarte oder Image-Datei retten — schreibgeschützt, nichts wird auf die Quelle geschrieben"
+            };
+            t["rec.source.drive"] = new[]
+            {
+                "خواندن مستقیم از درایو (نیاز به دسترسی مدیر)",
+                "Read directly from a drive (administrator required)",
+                "Direkt vom Laufwerk lesen (Administratorrechte nötig)"
+            };
+            t["rec.source.file"] = new[]
+            {
+                "خواندن از فایل ایمیج:",
+                "Read from an image file:",
+                "Aus Image-Datei lesen:"
+            };
+            t["rec.refresh"] = new[] { "بازخوانی", "Refresh", "Aktualisieren" };
+            t["rec.browse"] = new[] { "انتخاب…", "Browse…", "Durchsuchen…" };
+            t["rec.output.label"] = new[] { "پوشه خروجی:", "Output folder:", "Ausgabeordner:" };
+            t["rec.opt.images"] = new[]
+            {
+                "عکس‌ها (JPG, PNG, GIF, BMP, WebP, HEIC)",
+                "Photos (JPG, PNG, GIF, BMP, WebP, HEIC)",
+                "Fotos (JPG, PNG, GIF, BMP, WebP, HEIC)"
+            };
+            t["rec.opt.videos"] = new[]
+            {
+                "ویدیوها (MP4, MOV, 3GP, AVI)",
+                "Videos (MP4, MOV, 3GP, AVI)",
+                "Videos (MP4, MOV, 3GP, AVI)"
+            };
+            t["rec.opt.organize"] = new[]
+            {
+                "مرتب‌سازی در پوشه‌های تاریخ‌دار",
+                "Sort into date folders",
+                "In Datumsordner sortieren"
+            };
+            t["rec.opt.dedupe"] = new[]
+            {
+                "حذف فایل‌های تکراری",
+                "Skip duplicate files",
+                "Doppelte Dateien überspringen"
+            };
+            t["rec.btn.start"] = new[] { "شروع بازیابی", "Start recovery", "Wiederherstellung starten" };
+            t["rec.btn.cancel"] = new[] { "لغو", "Cancel", "Abbrechen" };
+            t["rec.btn.open"] = new[] { "باز کردن پوشه خروجی", "Open output folder", "Ausgabeordner öffnen" };
+            t["rec.log.title"] = new[] { "گزارش:", "Log:", "Protokoll:" };
+            t["rec.log.start"] = new[]
+            {
+                "شروع بازیابی از {0} به {1} …",
+                "Recovery started from {0} to {1} …",
+                "Wiederherstellung von {0} nach {1} gestartet …"
+            };
+            t["rec.log.done"] = new[]
+            {
+                "پایان: {0} فایل بازیابی شد (از {1} مورد یافته‌شده؛ تکراری {2}، ناموفق {3}، تودرتو {4}) در {5}",
+                "Done: {0} files recovered (of {1} found; duplicates {2}, failed {3}, nested {4}) in {5}",
+                "Fertig: {0} Dateien wiederhergestellt (von {1} gefunden; Duplikate {2}, fehlgeschlagen {3}, verschachtelt {4}) in {5}"
+            };
+            t["rec.log.report"] = new[]
+            {
+                "گزارش کامل: {0}",
+                "Full report: {0}",
+                "Vollständiger Bericht: {0}"
+            };
+            t["rec.log.nothing"] = new[]
+            {
+                "هیچ فایل قابل بازیابی پیدا نشد.",
+                "No recoverable files were found.",
+                "Es wurden keine wiederherstellbaren Dateien gefunden."
+            };
+            t["rec.col.file"] = new[] { "فایل", "File", "Datei" };
+            t["rec.col.type"] = new[] { "نوع", "Type", "Typ" };
+            t["rec.col.size"] = new[] { "حجم", "Size", "Größe" };
+            t["rec.col.date"] = new[] { "تاریخ", "Date", "Datum" };
+            t["rec.col.status"] = new[] { "وضعیت", "Status", "Status" };
+            t["rec.status.ready"] = new[]
+            {
+                "آماده. منبع و پوشه خروجی را انتخاب کنید.",
+                "Ready. Choose a source and an output folder.",
+                "Bereit. Quelle und Ausgabeordner wählen."
+            };
+            t["rec.status.starting"] = new[]
+            {
+                "در حال آماده‌سازی…",
+                "Preparing…",
+                "Wird vorbereitet…"
+            };
+            t["rec.status.scanning"] = new[]
+            {
+                "در حال اسکن… {0} از {1} ({2}٪) — یافته‌ها: {3}",
+                "Scanning… {0} of {1} ({2}%) — found: {3}",
+                "Suche läuft… {0} von {1} ({2} %) — gefunden: {3}"
+            };
+            t["rec.status.recovering"] = new[]
+            {
+                "در حال ذخیره… {0} از {1} فایل — یافته‌ها: {2} — بازیابی‌شده: {3}",
+                "Saving… file {0} of {1} — found: {2} — recovered: {3}",
+                "Speichern… Datei {0} von {1} — gefunden: {2} — wiederhergestellt: {3}"
+            };
+            t["rec.status.writing"] = new[]
+            {
+                "در حال نوشتن گزارش…",
+                "Writing report…",
+                "Bericht wird geschrieben…"
+            };
+            t["rec.status.cancelling"] = new[]
+            {
+                "در حال لغو…",
+                "Cancelling…",
+                "Wird abgebrochen…"
+            };
+            t["rec.status.done"] = new[]
+            {
+                "پایان: {0} فایل بازیابی شد ({1})",
+                "Done: {0} files recovered ({1})",
+                "Fertig: {0} Dateien wiederhergestellt ({1})"
+            };
+            t["rec.status.cancelled"] = new[]
+            {
+                "بازیابی لغو شد.",
+                "Recovery cancelled.",
+                "Wiederherstellung abgebrochen."
+            };
+            t["rec.status.failed"] = new[]
+            {
+                "خطا: {0}",
+                "Error: {0}",
+                "Fehler: {0}"
+            };
+            t["rec.drive.removable"] = new[] { "جداشدنی", "Removable", "Wechsel" };
+            t["rec.drive.fixed"] = new[] { "ثابت", "Fixed", "Fest" };
+            t["rec.dlg.image"] = new[]
+            {
+                "انتخاب فایل ایمیج",
+                "Choose image file",
+                "Image-Datei wählen"
+            };
+            t["rec.dlg.imageFilter"] = new[]
+            {
+                "فایل‌های ایمیج (*.img;*.bin;*.iso;*.dd;*.raw)|*.img;*.bin;*.iso;*.dd;*.raw|همه فایل‌ها (*.*)|*.*",
+                "Image files (*.img;*.bin;*.iso;*.dd;*.raw)|*.img;*.bin;*.iso;*.dd;*.raw|All files (*.*)|*.*",
+                "Image-Dateien (*.img;*.bin;*.iso;*.dd;*.raw)|*.img;*.bin;*.iso;*.dd;*.raw|Alle Dateien (*.*)|*.*"
+            };
+            t["rec.dlg.output"] = new[]
+            {
+                "انتخاب پوشه خروجی",
+                "Choose output folder",
+                "Ausgabeordner wählen"
+            };
+            t["rec.msg.needSource.title"] = new[] { "توجه", "Notice", "Hinweis" };
+            t["rec.msg.needSource.body"] = new[]
+            {
+                "یک درایو یا فایل ایمیج به‌عنوان منبع انتخاب کنید.",
+                "Choose a drive or an image file as the source.",
+                "Wählen Sie ein Laufwerk oder eine Image-Datei als Quelle."
+            };
+            t["rec.msg.needOutput.title"] = new[] { "توجه", "Notice", "Hinweis" };
+            t["rec.msg.needOutput.body"] = new[]
+            {
+                "پوشه خروجی را مشخص کنید.",
+                "Choose an output folder.",
+                "Wählen Sie einen Ausgabeordner."
+            };
+            t["rec.msg.needType.title"] = new[] { "توجه", "Notice", "Hinweis" };
+            t["rec.msg.needType.body"] = new[]
+            {
+                "حداقل یکی از گزینه‌های عکس یا ویدیو را فعال کنید.",
+                "Enable at least one of photos or videos.",
+                "Aktivieren Sie mindestens Fotos oder Videos."
+            };
+            t["rec.msg.conflict.title"] = new[]
+            {
+                "پوشه خروجی نامعتبر",
+                "Invalid output folder",
+                "Ungültiger Ausgabeordner"
+            };
+            t["rec.msg.conflict.body"] = new[]
+            {
+                "پوشه خروجی نمی‌تواند روی همان درایوی باشد که به‌صورت خام خوانده می‌شود. درایو دیگری انتخاب کنید.",
+                "The output folder cannot be on the same drive that is being read raw. Choose another drive.",
+                "Der Ausgabeordner darf nicht auf dem Laufwerk liegen, das roh gelesen wird. Wählen Sie ein anderes Laufwerk."
+            };
+            t["rec.msg.confirm.title"] = new[]
+            {
+                "تأیید بازیابی",
+                "Confirm recovery",
+                "Wiederherstellung bestätigen"
+            };
+            t["rec.msg.confirm.body"] = new[]
+            {
+                "منبع: {0}\nخروجی: {1}\n\n{2}\nفقط خواندن از منبع انجام می‌شود و هیچ چیزی روی آن نوشته نمی‌شود. ادامه می‌دهید؟",
+                "Source: {0}\nOutput: {1}\n\n{2}\nThe source is only read from; nothing is written to it. Continue?",
+                "Quelle: {0}\nAusgabe: {1}\n\n{2}\nDie Quelle wird nur gelesen; nichts wird darauf geschrieben. Fortfahren?"
+            };
+            t["rec.msg.confirm.readOnly"] = new[]
+            {
+                "برای درایو خام، برنامه باید با دسترسی مدیر اجرا شود.",
+                "For a raw drive, the app must be running as administrator.",
+                "Für ein Roh-Laufwerk muss die App als Administrator laufen."
+            };
+            t["rec.msg.access.title"] = new[]
+            {
+                "دسترسی امکان‌پذیر نیست",
+                "Access not possible",
+                "Zugriff nicht möglich"
+            };
+            t["rec.msg.access.body"] = new[]
+            {
+                "خواندن خام از درایو به دسترسی مدیر نیاز دارد.\n\nبرنامه را با کلیک راست → «Run as administrator» اجرا کنید،\nیا از یک فایل ایمیج (مثل card.img) به‌عنوان منبع استفاده کنید.",
+                "Reading a drive raw requires administrator rights.\n\nRight-click the app and choose “Run as administrator”, or use an image file (for example card.img) as the source.",
+                "Das rohe Lesen eines Laufwerks erfordert Administratorrechte.\n\nStarten Sie die App per Rechtsklick → „Als Administrator ausführen“ oder verwenden Sie eine Image-Datei (z. B. card.img) als Quelle."
+            };
+            t["rec.msg.done.title"] = new[]
+            {
+                "بازیابی تمام شد",
+                "Recovery finished",
+                "Wiederherstellung beendet"
+            };
+            t["rec.msg.done.body"] = new[]
+            {
+                "بازیابی‌شده: {0} فایل ({1})\nتکراری (رد شد): {2}\nناموفق: {3}\nتودرتو (نادیده گرفته شد): {4}\n\nگزارش: {5}",
+                "Recovered: {0} files ({1})\nDuplicates skipped: {2}\nFailed: {3}\nNested (ignored): {4}\n\nReport: {5}",
+                "Wiederhergestellt: {0} Dateien ({1})\nDuplikate übersprungen: {2}\nFehlgeschlagen: {3}\nVerschachtelt (ignoriert): {4}\n\nBericht: {5}"
+            };
+            t["rec.state.recovered"] = new[] { "بازیابی‌شده", "Recovered", "Wiederhergestellt" };
+            t["rec.state.duplicate"] = new[] { "تکراری", "Duplicate", "Duplikat" };
+            t["rec.state.failed"] = new[] { "ناموفق", "Failed", "Fehlgeschlagen" };
+            t["rec.state.nested"] = new[] { "تودرتو", "Nested", "Verschachtelt" };
+            t["menu.recovery"] = new[] { "ریکاوری", "Recovery", "Wiederherstellung" };
+            t["rec.msg.busy"] = new[]
+            {
+                "ابتدا عملیات جاری را لغو یا تمام کنید.",
+                "Finish or cancel the current operation first.",
+                "Beenden oder brechen Sie zuerst den laufenden Vorgang ab."
+            };
+
             return t;
         }
     }

@@ -74,7 +74,7 @@ namespace UnhideTool
                 "  --lang=fa      Persian UI (also en, de)" + Environment.NewLine +
                 "  --theme=dark   Start with the dark theme (also light)" + Environment.NewLine +
                 "  --about        Open the About dialog only" + Environment.NewLine + Environment.NewLine +
-                "Shortcuts: Ctrl+1/2/3 language  ·  Ctrl+L/Ctrl+D theme  ·  F1 about";
+                "Shortcuts: Ctrl+1/2/3 language  ·  Ctrl+L/Ctrl+D theme  ·  Ctrl+R recovery  ·  F1 about";
             MessageBox.Show(text, L10n.AppName, MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
     }

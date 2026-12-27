@@ -83,6 +83,7 @@ Werden die Ordner in einem bereits geöffneten Explorer-Fenster nicht sichtbar, 
 |---|---|
 | `Ctrl+1` / `Ctrl+2` / `Ctrl+3` | فارسی / English / Deutsch |
 | `Ctrl+L` / `Ctrl+D` | helles / dunkles Design |
+| `Ctrl+R` | Bereich Wiederherstellung öffnen |
 | `F5` | Laufwerksliste aktualisieren |
 | `F1` | Über-Dialog |
 | `Ctrl+Q` | Beenden |
@@ -96,6 +97,21 @@ UnhideTool.exe [drive] [--lang=fa|en|de] [--theme=light|dark] [--about]
 ```bat
 UnhideTool.exe J: --lang=de --theme=dark
 ```
+
+## Wiederherstellung
+
+Der Bereich **Wiederherstellung** (Menü **Wiederherstellung**, Schaltfläche in der Aktionsleiste oder `Ctrl+R`) rettet gelöschte oder verlorene Fotos und Videos von einer Speicherkarte oder aus einer Image-Datei — **schreibgeschützt**: Auf die Quelle wird nie geschrieben.
+
+- **Zwei Quellen** — ein Laufwerk direkt lesen (`\\.\X:`, erfordert *Als Administrator ausführen*) oder eine Image-Datei wie `card.img` (ohne Adminrechte).
+- **Kein Dateisystem nötig** — die Rohbytes werden nach Dateisignaturen durchsucht; funktioniert auch bei formatierten, beschädigten oder RAW-Karten.
+- **Fotos** — JPEG, PNG, GIF, BMP, WebP, HEIC. Jedes Bild wird vor dem Speichern dekodiert und geprüft; verschachtelte EXIF-Vorschaubilder in größeren Dateien werden nicht als eigene Dateien extrahiert.
+- **Videos** — MP4, MOV, 3GP, AVI (container-basiert, daher wird das echte Dateiende gefunden).
+- **Paralleler Scan** — die Quelle wird in Blöcke geteilt, die mehrere Threads schreibgeschützt scannen; jederzeit abbrechbar.
+- **Duplikate & Datum** — identische Dateien werden per SHA-256 erkannt und übersprungen; EXIF- bzw. MP4-Daten werden gelesen und die Dateien in `YYYY-MM-DD`-Ordner sortiert (`_no_date`, wenn kein Datum vorhanden ist).
+- **Bericht** — `recovery-report.txt` (Zusammenfassung) und `recovery-files.csv` (Offset, Größe, Datum, SHA-256, Status jedes Kandidaten) werden neben die wiederhergestellten Dateien geschrieben.
+- **Sichere Ausgabe** — der Ausgabeordner darf nicht auf demselben Laufwerk liegen wie eine roh gelesene Quelle.
+
+> Das rohe Lesen eines Laufwerks erfordert Administratorrechte. Bei verweigertem Zugriff die App als Administrator starten oder eine Image-Datei verwenden.
 
 ## Was geändert wird — und was nicht
 
